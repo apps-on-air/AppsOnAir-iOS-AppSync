@@ -1,3 +1,7 @@
+## 1.4.1
+
+* Published to the AppsOnAir CocoaPods specs repo (CocoaPods Trunk is read-only since 2 December 2026); add `source 'https://github.com/apps-on-air/cocoapods-specs.git'` to your Podfile
+
 ## 1.4.0
 
 * Added iOS 27 / Xcode 27 support
